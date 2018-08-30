@@ -13,7 +13,7 @@
 
 #### Research
 
-Read Chapter 1 of FORM + CODE, found in this repo [here](https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%201.pdf). Post your comments in the corresponding Discussion session of canvas. 
+Read Chapter 1 of FORM + CODE, found in this repo [here](https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%201.pdf). Download the pdf via a 'Download' button in the upper right part of the screen. Post your comments in the corresponding Discussion session of canvas. 
 
 Check out the exhibition page on the Processing.org site. Look at some projects and find something that you think is interesting: [https://processing.org/exhibition/](https://processing.org/exhibition/)
 
