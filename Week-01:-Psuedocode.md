@@ -15,9 +15,9 @@ Check out the exhibition page on the Processing.org site. Look at some projects 
 
 Watch the following videos - they are by an NYU professor named Daniel Shiffman who has been generous enough to share a ton of videos on youtube - they're a great resource and are going to be really useful for recapping our weekly material.
 
-[What is Programming?](https://youtu.be/AImF__7FyzM)
-[Drawing with Pixels](https://youtu.be/a562vsSI2Po)
-[Using Processing](https://youtu.be/5N31KNgOO0g)
-[Color](https://youtu.be/n2oHuKG_BQc)
+* [What is Programming?](https://youtu.be/AImF__7FyzM)
+* [Drawing with Pixels](https://youtu.be/a562vsSI2Po)
+* [Using Processing](https://youtu.be/5N31KNgOO0g)
+* [Color](https://youtu.be/n2oHuKG_BQc)
 
 
