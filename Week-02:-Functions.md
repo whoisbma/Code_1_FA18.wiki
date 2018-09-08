@@ -1,38 +1,30 @@
-command T - (clean up)
-command / - (comment this line i.e. deactivate)
+### Topics
 
+* Using functions to package/encapsulate behavior
+* Defining `void` functions, arguments/parameters)
+* Function overloading (G, GA, RGB, RGBA)
+* Basic terminal/command line navigation
+* Processing shortcuts, comments, indentation (command-T, command-/)
 
-how to define a function:
+### Review
+
+Defining functions: 
+
+```
 void <functionName>() {
-  // do function stuff here
+  // function behavior goes here
 }
+```
 
-defining a function with arguments:
+Defining functions with arguments:
+
+```
 void <functionName>(<argument type> <argument name>) {
-
+   // do something with <argument name> here 
 }
+```
 
 
-void myFunc(int myArg) {
-  println(myArg);
-}
-
-
-function overloading
-fill(g)
-fill(g, a)
-fill(r, g, b)
-fill(r, g, b, a)
-
-line(x1, y1, x2, y2)
-line(x1, y1, x2, y2, x3, y3)
-
-
-
-
-2 kinds of things that computers do: 
-1- store information
-2- do some kind of operation (math)
 
 make 4 lines connecting 4 points
 x1, y1, x2, y2
@@ -179,12 +171,12 @@ void eyes(int x, int y, int size) {
   ellipseMode(RADIUS);
   fill(255);
   strokeWeight(10);
-  ellipse(x ,y,size *4/3,size * 4/3);
+  ellipse(x, y, size*4/3, size * 4/3);
   fill(255,0,0);
   strokeWeight(1);
-  ellipse(x,y,size/2,size/2);
+  ellipse(x, y, size/2, size/2);
   fill(0);
   rectMode(CENTER);
-  rect(x,y,size,size/4);
+  rect(x, y, size, size/4);
 }
 ```
