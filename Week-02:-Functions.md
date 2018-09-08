@@ -3,12 +3,13 @@
 * Using functions to package/encapsulate behavior
 * Defining `void` functions, arguments/parameters)
 * Function overloading (G, GA, RGB, RGBA)
+* Terminal/command line as basic interface to the operating system
 * Basic terminal/command line navigation
 * Processing shortcuts, comments, indentation (command-T, command-/)
 
 ### Review
 
-Defining functions: 
+**Defining functions:** 
 
 ```
 void <functionName>() {
@@ -16,7 +17,7 @@ void <functionName>() {
 }
 ```
 
-Defining functions with arguments:
+**Defining functions with arguments:**
 
 ```
 void <functionName>(<argument type> <argument name>) {
@@ -24,6 +25,16 @@ void <functionName>(<argument type> <argument name>) {
 }
 ```
 
+**Basic Terminal commands**
+
+* pwd - print working directory
+* ls - list everything in the current directory
+* cd - change directory
+* cd .. - go "up" one directory
+* touch - create a file (argument is filename)
+* rm - remove a file
+* mkdir - create a directory (folder)
+* rmdir - remove the directory (folder)
 
 
 make 4 lines connecting 4 points
@@ -40,26 +51,6 @@ myRectangle(x1, y1, x2, y2);
 [] [] [x] [] [] [] [] [x] [] [] [] [] [] [] 
 [] [] [x] [x] [x] [x] [x] [] [] [] [] [] [] [] 
 [] [] [] [] [] [] [] [] [] [] [] [] [] [] 
-
-what is a function?
-
-
-
-GIT - how we're going to turn in homework (later)
-- version control
-- best used via command line (terminal) 
-
-TERMINAL
-- interface to the operating system
-
-pwd - print working directory
-ls - list everything in the current directory
-cd - change directory
-cd .. - go "up" one directory
-touch - create a file (argument is filename)
-rm - remove a file
-mkdir - create a directory (folder)
-rmdir - remove the directory (folder)
 
 
 head
