@@ -36,138 +36,26 @@ void <functionName>(<argument type> <argument name>) {
 * mkdir - create a directory (folder)
 * rmdir - remove the directory (folder)
 
+### Reading
 
-make 4 lines connecting 4 points
-x1, y1, x2, y2
-line(x1, y1, x2, y1);
-line(x2, y1, x2, y2);
-line(7, 4, 3, 4);
-line(3, 4, 3, 0);
+Read Chapter 2 of FORM + CODE, found [here](https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%202.pdf)
 
-myRectangle(x1, y1, x2, y2);
+### Homework
 
-[] [] [x] [x] [x] [x] [x] [] [] [] [] [] [] []
-[] [] [x] [] [] [] [] [x] [] [] [] [] [] [] 
-[] [] [x] [] [] [] [] [x] [] [] [] [] [] [] 
-[] [] [x] [x] [x] [x] [x] [] [] [] [] [] [] [] 
-[] [] [] [] [] [] [] [] [] [] [] [] [] [] 
+The homework this week is to **create an interactive scene** using the techniques we learned in class. Post your code directly into the submission text area. As far as what encompasses a "scene" - I'll leave this up to you.
 
+A key word here is "interactive" - this means that your program should respond to user input in some way. I suggest using mouseX and mouseY to affect something like color or position of something in your code, but have a look in the Processing reference page for more ways to get user input, like key presses.
 
-head
-eye
-mouth
-arm
-body
-leg
-tail
+There are a few goals to hit for this to be complete:
 
+**Encapsulate your code into functions** - just as we made a function to encapsulate our face drawing, start to break down what the components of your scene are, and break them into separate functions. If you drew some kind of abstract landscape, maybe your functions would be `drawHorizon()`, `drawMountains()`, `drawCityScape()`. If you made a robot, maybe you would encapsulate your face into different features - `drawHead()`, `drawBody()`, etc. Maybe then you would encapsulate all of this into a single function, called `drawRobot()`.
 
-```
-void setup() {
-  size(1000, 1000);
-}
+**Parameterize your functions** - give your functions arguments. instead of just having `drawEyes()`, you might want to have the function take two arguments that position the eyes around a center x, y point - `drawEyes(200,200)`. Maybe you want even more arguments that would change the size of the eyes - `drawEyes(200,200,10)`. Maybe you could have more arguments that would indicate the color of the eyes - this could be something like `drawEyes(200,200,10,255,0,0)` - x, y, size, R, G, B. Pass those arguments into the body of the function to have them modify what you are drawing.
 
-void draw() {
-  background(255);
-  pigNose(100, 100, 100);
-  pigNose(200, 100, 100);
-  pigNose(300, 700, 100);
-  pigNose(700, 200, 100);
-  //pigNose(mouseX, mouseY, 100);
+**Parameterize the rest of the program** - similarly, identify what the other "things" are in the sketch and make sure they have named variables. Instead of an `ellipse(200, 100, 50, 50)` for a moon, give it variables to draw with instead. `ellipse(moonPosX, moonPosY, moonSize, moonSize)` for example.
 
-  
-  //greyCircle(width/2, height/2, mouseX);
-  println(mouseX);
-  greyCircle(width/2, height/2, 500, mouseX);
-}
+As for translation and rotation, all I ask for this week is that you experiment with it a little bit. We haven't covered all of the topic so incorporating it into your scene might prove a little difficult.
 
-// create a new function called alienFace()
-void pigNose(int x, int y, int size) {
-  strokeWeight(5);
-  fill(244, 155, 200);
-  ellipse(x, y, size, size);
-  fill(0);
-  ellipse(x - size/4, y, size/8, size/2);
-  ellipse(x + size/4, y, size/8, size/2);
-  //line(width/2 - 50, 400, width/2 + 50, 400);
-}
+Watch the following video: [Functions Basics](https://www.youtube.com/watch?v=zBo2D3Myo6Q)
 
-void greyCircle(int x, int y, int r) {
-  fill(150);
-  ellipse(x, y, r * 2, r * 2);
-}
-
-void greyCircle(int x, int y, int r, int c) {
-  fill(c);
-  ellipse(x, y, r * 2, r * 2);
-}
-
-//greyCircle(100, 100, 100);
-//greyCircle(100, 100, 100, 150);
-```
-
-```
-void setup() {
-  size(1000, 1000);
-}
-
-void draw() {
- drawMonster(300, 300);
- drawMonster(0, 600);
- drawMonster(600, 600);
-}
-
-void drawMonster(int x, int y) {
-  stroke(0);
-  drawBody(x, y, 200, 200, 100, 150);
-  monstereyes(x + 190, y + 150);
-}
-
-void drawBody(int x, int y, int w, int r, int g, int b){
-  
-  fill(r,g,b);
-  //noStroke();
-  triangle(x,y,x+w,y,x+w/2,y+3*w/2);
-  triangle(x+w,y,x+w/2,y+3*w/2,x+3*w/2,y+3*w/2);
-  triangle(x+w,y,x+2*w,y,x+3*w/2,y+3*w/2);
-  arc(x+w, y+1.5*w, w, 2.5*w, 0, PI, OPEN);
-  }
-  
-// this is the function to draw a leg
-// choose width (x) and height (y)
-// rgb color of each leg (r1, r2, g1, g2, b1, b2)
-void drawLegs(int x, int y, int r1, int g1, int b1, int r2, int g2, int b2) {
-  fill (r1, g1, b1);
-  triangle(x, y, x + 100, y + 400, x + 100, y);
-  fill (r2, g2, b2);
-  triangle(x * 4, y, x * 6, y * 5, x * 8, y);
-}
-
-void pinkarm(int x1, int y1, int x2, int y2) {
-  strokeWeight(30);
-  line(x1, y1, x2, y2);
-  ellipse(x2, y2, 50, 50);
-  noStroke();
-  fill(255, 194, 249);
-  stroke(228, 155, 212);
-}
-
-void monstereyes(int x, int y ){
-  eyes(x - 100,y,30);
-  eyes(x + 100,y,30);
-  eyes(x,y -100,30);
-}
-
-void eyes(int x, int y, int size) {
-  ellipseMode(RADIUS);
-  fill(255);
-  strokeWeight(10);
-  ellipse(x, y, size*4/3, size * 4/3);
-  fill(255,0,0);
-  strokeWeight(1);
-  ellipse(x, y, size/2, size/2);
-  fill(0);
-  rectMode(CENTER);
-  rect(x, y, size, size/4);
-}
-```
+Paste your code and comments directly into the assignment body area in canvas, same as last week.
