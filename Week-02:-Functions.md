@@ -38,7 +38,9 @@ void <functionName>(<argument type> <argument name>) {
 
 ### Reading
 
-Read Chapter 2 of FORM + CODE, found [here](https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%202.pdf)
+Read Chapter 2 of FORM + CODE, found [here](https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%202.pdf) and post to the discussion board in class.
+
+Check out the example code in this repo, here: [https://github.com/whoisbma/Code_1_FA18/tree/master/week-02](https://github.com/whoisbma/Code_1_FA18/tree/master/week-02)
 
 ### Homework
 
