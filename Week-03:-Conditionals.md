@@ -50,3 +50,57 @@ Function Returns
 coding style
 - indentation
 - variable naming conventions (camelCase) 
+
+translate(x, y) moves the whole coordinate system. x, y becomes the new 0, 0.
+
+pushMatrix() - telling computer to remember the current coordinate translation. 
+
+popMatrix() - restores the last remembered coordinate translation
+
+every pushMatrix needs a corresponding popMatrix and you can 'nest' matrix pushes and pops inside one another
+
+conditionals
+
+if something? then something else. otherwise, ...
+
+question: should i take an umbrella to work today?
+- if its raining, i should take an umbrella.
+- if weather app says its going to rain, take an umbrella.
+- if it looks cloudy and gloomy, i should an umbrella.
+- otherwise, don't take an umbrella. 
+
+boolean isRaining = false;
+
+```
+if (isRaining == true) {
+  takeUmbrella();
+  goToWork();
+} else {
+  goToWork();
+}
+```
+
+- "if" section of the conditional- only runs if the statement resolves to true.
+- "else" section of the conditional - only runs if the statement resolves to false.
+
+
+- = --> "assignment operator"
+- == --> "comparison operator"
+- != not equals
+- !
+
+
+`if (!isRaining)` same as `if (isRaining != true)`
+
+`if (isRaining)` same as `if (isRaining == true)`
+
+- > greater than
+- < less than
+- >= greater than or equal to
+- <= less than or equal to
+- && AND operator 
+- || OR operator
+
+- if (checks a condition), 
+- else if (checks a subsequent condition), 
+- else (if no conditions are met)
