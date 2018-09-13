@@ -1,3 +1,5 @@
+### Topics
+
 * Github account setup, posting gists
 * Additional variable types
 * Non-void functions
