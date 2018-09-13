@@ -1,6 +1,6 @@
 ### Topics
 
-* Github account setup, posting gists
+* Github account setup, posting gists, terminal review
 * Additional variable types
 * Non-void functions
 * Function scope
