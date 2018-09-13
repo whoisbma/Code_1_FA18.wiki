@@ -1,0 +1,8 @@
+* Github account setup, posting gists
+* Additional variable types
+* Non-void functions
+* Function scope
+* Canvas translation
+* Conditional diagram
+* Boolean logic, logical operators, if, else, else if
+* Drawing repeating patterns with conditionals
