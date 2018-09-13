@@ -5,6 +5,6 @@
 * Non-void functions
 * Function scope
 * Canvas translation
-* Conditional diagram
+* Conditional diagrams
 * Boolean logic, logical operators, if, else, else if
 * Drawing repeating patterns with conditionals
