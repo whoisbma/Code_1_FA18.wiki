@@ -30,12 +30,12 @@ scope - how does {} influence the existence of variables?
 - if you define something in global scope, all other scopes can see it.
 
 variable definition - saying to the computer "create a new variable of some type."
-`int myNum;`
-`int myNum2 = 100;`
+- `int myNum;`
+- `int myNum2 = 100;`
 
 variable assigning - computer, please set the value of a variable to something
-`myNum = 10;`
-`myNum2 = -10;`
+- `myNum = 10;`
+- `myNum2 = -10;`
 
 processing does default assignment to variables that haven't been explicitly defined.
 
