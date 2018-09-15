@@ -106,7 +106,7 @@ Check out the example code in this repo, here: [https://github.com/whoisbma/Code
 
 Two parts to the homework:
 
-### 1- Conditional Flow Diagram and Pseudocode
+#### 1- Conditional Flow Diagram and Pseudocode
 
 Create a conditional flow chart based on anything you like (be creative please). Then write pseudocode for how it would be represented in code. Paste the image into your canvas submission area.
 
@@ -114,7 +114,7 @@ Here's the example I showed in class:
 
 ![https://github.com/whoisbma/Code_1_FA17/blob/master/misc/conditional%20flow%20diagram.jpg?raw=true](https://github.com/whoisbma/Code_1_FA17/blob/master/misc/conditional%20flow%20diagram.jpg?raw=true)
 
-### 2- Repeating Pattern with translation and rotation
+#### 2- Repeating Pattern with translation and rotation
 
 For this part of the homework, create a gist with your new Github account at [gist.github.com](gist.github.com) and post a link to it in the Canvas submission field. 
 
