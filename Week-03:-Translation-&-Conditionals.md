@@ -104,7 +104,7 @@ Check out the example code in this repo, here: [https://github.com/whoisbma/Code
 
 ### Homework
 
-Two parts to the homework:
+There are three parts to the homework:
 
 #### 1- Conditional Flow Diagram and Pseudocode
 
@@ -125,3 +125,11 @@ It should also use conditionals to control its movement - for example, it could 
 ![https://raw.githubusercontent.com/whoisbma/Code_1_FA17/master/misc/patterns0.png](https://raw.githubusercontent.com/whoisbma/Code_1_FA17/master/misc/patterns0.png)
 
 Try playing with colors and shape sizes that are affected by different sorts of parameters. The goal is to have something visually interesting! 
+
+#### 3 - Function Practice
+
+In another gist link posted to Canvas, write functions that do the following:
+
+* Write a function that checks to see if the number given as an argument is greater than 10, then returns true or false. 
+* Write a function that concatenates two Strings given as arguments together, then returns the result. 
+* Write a function that returns the squared value of an argument number.
