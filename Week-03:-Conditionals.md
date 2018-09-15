@@ -11,22 +11,22 @@
 
 ### Review 
 
-#### More Variables and Functions
+#### More Variables
 
 * important variable types: int, float, boolean, String
 * less important variable types: char, double, short, long
 * string concatenation: "adding" strings together
 * escape characters: `\n` `\t`
 
-**scope**: usually defined by brackets { }
+Scope: usually defined by brackets { }
 * if you define something in local scope, ONLY that scope has access to it.
 * if you define something in global scope, all other scopes can see it.
 
-**defining variables**: create a new variable of some specific type.
+Defining Variables: create a new variable of some specific type.
 * `int myNum;`
 * `String myStr;
 
-**assigning variables** - set the value of an existing variable.
+Assigning Variables - set the value of an existing variable.
 - `myNum = 10;`
 - `myStr = "Hello";`
 
@@ -83,16 +83,16 @@ if (isRaining == true || looksCloudy == true) {
 }
 ```
 
-* = --> "assignment operator"
-* == --> "comparison operator"
-* != not equals
-* ! not
-* > greater than
-* < less than
-* >= greater than or equal to
-* <= less than or equal to
-* && AND operator 
-* || OR operator
+* `=` --> "assignment operator"
+* `==` --> "comparison operator"
+* `!=` not equals
+* `!` not
+* `>` greater than
+* `<` less than
+* `>=` greater than or equal to
+* `<=` less than or equal to
+* `&&` AND operator 
+* `||` OR operator
 
 Note - `if (isRaining)` is the same as `if (isRaining == true)` and `if (!isRaining)` is the same as `if (isRaining != true)`
 
