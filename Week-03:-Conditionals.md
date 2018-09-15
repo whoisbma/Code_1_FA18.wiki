@@ -11,68 +11,71 @@
 
 ### Review 
 
-variables types:
-- integer (int)  
-- float
-- boolean (bool)
-- String
+#### More Variables and Functions
 
-less important: 
-- character (char)
-- double, short, long
+* important variable types: int, float, boolean, String
+* less important variable types: char, double, short, long
+* string concatenation: "adding" strings together
+* escape characters: `\n` `\t`
 
-string concatenation
+**scope**: usually defined by brackets { }
+* if you define something in local scope, ONLY that scope has access to it.
+* if you define something in global scope, all other scopes can see it.
 
-escape characters \n \t
+**defining variables**: create a new variable of some specific type.
+* `int myNum;`
+* `String myStr;
 
-scope - how does {} influence the existence of variables?
-- if you define something in local scope, ONLY that scope has access to it.
-- if you define something in global scope, all other scopes can see it.
-
-variable definition - saying to the computer "create a new variable of some type."
-- `int myNum;`
-- `int myNum2 = 100;`
-
-variable assigning - computer, please set the value of a variable to something
+**assigning variables** - set the value of an existing variable.
 - `myNum = 10;`
-- `myNum2 = -10;`
+- `myStr = "Hello";`
 
-processing does default assignment to variables that haven't been explicitly defined.
+You can define and assign in the same line of code: `int myNum = 100;`
 
-Function Returns
-- y = f(x)
-- side effect
+If you don't, Processing does default assignment to number and boolean variables that haven't been assigned values.
 
-2 ways to write functions - 
-- functions that just do something (side effects)
-- functions that give back a value.
+#### Non-Void Functions
 
-coding style
-- indentation
-- variable naming conventions (camelCase) 
-
-translate(x, y) moves the whole coordinate system. x, y becomes the new 0, 0.
-
-pushMatrix() - telling computer to remember the current coordinate translation. 
-
-popMatrix() - restores the last remembered coordinate translation
-
-every pushMatrix needs a corresponding popMatrix and you can 'nest' matrix pushes and pops inside one another
-
-conditionals
-
-if something? then something else. otherwise, ...
-
-question: should i take an umbrella to work today?
-- if its raining, i should take an umbrella.
-- if weather app says its going to rain, take an umbrella.
-- if it looks cloudy and gloomy, i should an umbrella.
-- otherwise, don't take an umbrella. 
-
-boolean isRaining = false;
+There are two ways to write functions - 
+1. functions that just do something (side effects) inside its scope.
+2. functions that give back (_return_) a value.
 
 ```
-if (isRaining == true) {
+void doSomething() {
+  println("I'm a side effect!");
+}
+```
+
+vs.
+
+```
+int returnSomething() {
+  println("I give back a value!");
+  return 1;
+}
+```
+
+#### Coordinate System Translation
+
+* `translate(x, y)` moves the whole coordinate system. x, y becomes the new 0, 0.
+* `pushMatrix()` - telling computer to remember the current coordinate translation. 
+* `popMatrix()` - restores the last remembered coordinate translation (every pushMatrix needs a corresponding popMatrix and you can 'nest' matrix pushes and pops inside one another)
+
+#### Conditionals
+
+* if (checks a condition), 
+* else if (checks a subsequent condition - can have as many as you like), 
+* else (if no conditions are met)
+
+A simple example and how it might look in code:
+
+```
+// question: should i take an umbrella to work today?
+// - if its raining, i should take an umbrella.
+// - or, if it looks cloudy, i should an umbrella.
+// - otherwise, don't take an umbrella. 
+
+if (isRaining == true || looksCloudy == true) {
   takeUmbrella();
   goToWork();
 } else {
@@ -80,27 +83,18 @@ if (isRaining == true) {
 }
 ```
 
-- "if" section of the conditional- only runs if the statement resolves to true.
-- "else" section of the conditional - only runs if the statement resolves to false.
+* = --> "assignment operator"
+* == --> "comparison operator"
+* != not equals
+* ! not
+* > greater than
+* < less than
+* >= greater than or equal to
+* <= less than or equal to
+* && AND operator 
+* || OR operator
+
+Note - `if (isRaining)` is the same as `if (isRaining == true)` and `if (!isRaining)` is the same as `if (isRaining != true)`
 
 
-- = --> "assignment operator"
-- == --> "comparison operator"
-- != not equals
-- !
 
-
-`if (!isRaining)` same as `if (isRaining != true)`
-
-`if (isRaining)` same as `if (isRaining == true)`
-
-- > greater than
-- < less than
-- >= greater than or equal to
-- <= less than or equal to
-- && AND operator 
-- || OR operator
-
-- if (checks a condition), 
-- else if (checks a subsequent condition), 
-- else (if no conditions are met)
