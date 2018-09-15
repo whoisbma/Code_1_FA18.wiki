@@ -96,5 +96,10 @@ if (isRaining == true || looksCloudy == true) {
 
 Note - `if (isRaining)` is the same as `if (isRaining == true)` and `if (!isRaining)` is the same as `if (isRaining != true)`
 
+### Reading
 
+Read Chapter 3 of FORM + CODE, found [here](https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%203.pdf) and post to the discussion board in class.
 
+Check out the example code in this repo, here: [https://github.com/whoisbma/Code_1_FA18/tree/master/week-03](https://github.com/whoisbma/Code_1_FA18/tree/master/week-03) - download it all by pressing the Clone or Download button on the right side, then pressing Download Zip.
+
+### Homework
