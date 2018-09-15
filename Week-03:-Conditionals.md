@@ -103,3 +103,25 @@ Read Chapter 3 of FORM + CODE, found [here](https://github.com/whoisbma/Code_1_F
 Check out the example code in this repo, here: [https://github.com/whoisbma/Code_1_FA18/tree/master/week-03](https://github.com/whoisbma/Code_1_FA18/tree/master/week-03), or download it all by pressing the Clone or Download button on the right side of the main page for the repo here: [https://github.com/whoisbma/Code_1_FA18](https://github.com/whoisbma/Code_1_FA18), then pressing Download Zip.
 
 ### Homework
+
+Two parts to the homework:
+
+### 1- Conditional Flow Diagram and Pseudocode
+
+Create a conditional flow chart based on anything you like (be creative please). Then write pseudocode for how it would be represented in code. Paste the image into your canvas submission area.
+
+Here's the example I showed in class:
+
+![https://github.com/whoisbma/Code_1_FA17/blob/master/misc/conditional%20flow%20diagram.jpg?raw=true](https://github.com/whoisbma/Code_1_FA17/blob/master/misc/conditional%20flow%20diagram.jpg?raw=true)
+
+### 2- Repeating Pattern with translation and rotation
+
+For this part of the homework, create a gist with your new Github account at [gist.github.com](gist.github.com) and post a link to it in the Canvas submission field. 
+
+Create a unique pattern or composition by drawing one or more shapes moving around the screen. It should use `translate()` to manage its position and rotation. Experiment with using nested translations to have multiple objects with their own or inherited coordinate systems.
+
+It should also use conditionals to control its movement - for example, it could behave like the one we did in class, moving right until it goes off the screen, then back left and down. Try other types of behaviors.
+
+![https://raw.githubusercontent.com/whoisbma/Code_1_FA17/master/misc/patterns0.png](https://raw.githubusercontent.com/whoisbma/Code_1_FA17/master/misc/patterns0.png)
+
+Try playing with colors and shape sizes that are affected by different sorts of parameters. The goal is to have something visually interesting! 
