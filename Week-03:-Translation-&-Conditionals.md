@@ -102,6 +102,10 @@ Read Chapter 3 of FORM + CODE, found [here](https://github.com/whoisbma/Code_1_F
 
 Check out the example code in this repo, here: [https://github.com/whoisbma/Code_1_FA18/tree/master/week-03](https://github.com/whoisbma/Code_1_FA18/tree/master/week-03), or download it all by pressing the Clone or Download button on the right side of the main page for the repo here: [https://github.com/whoisbma/Code_1_FA18](https://github.com/whoisbma/Code_1_FA18), then pressing Download Zip.
 
+### Watching
+
+Check out the following Dan Shiffman videos: [https://youtu.be/wsI6N9hfW7E](https://youtu.be/wsI6N9hfW7E)
+
 ### Homework
 
 There are three parts to the homework:
