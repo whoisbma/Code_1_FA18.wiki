@@ -83,8 +83,8 @@ if (isRaining == true || looksCloudy == true) {
 }
 ```
 
-* `=` --> "assignment operator"
-* `==` --> "comparison operator"
+* `=` assignment operator
+* `==` comparison operator
 * `!=` not equals
 * `!` not
 * `>` greater than
