@@ -1,6 +1,19 @@
 ### Topics
 * `map()`
-* `while` loops, `for` loops, 2D nested loops, 3D nested loops, `break`, `switch`
+* `while` loops
+* `for` loops
+* 2D nested loops, 3D nested loops
+* `break`
+* `switch`
+* understanding consecutive loops vs. immediate execution loops
+
+### Review
+
+Daniel Shiffman's videos on loops are great. Make sure to go over them. [https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bm-3M4Wntd4yYZGKwiKfrQ](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bm-3M4Wntd4yYZGKwiKfrQ)
+
+### Reading
+
+[Chapter 4 of FORM + CODE](https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%204.pdf)
 
 ### Homework
 
