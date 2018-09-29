@@ -31,74 +31,8 @@ Go through the following resources to review:
 * [https://www.youtube.com/watch?v=NptnmWvkbTw](https://www.youtube.com/watch?v=NptnmWvkbTw) 
 * [https://www.youtube.com/watch?v=47JBVxCWXJA](https://www.youtube.com/watch?v=47JBVxCWXJA)
 
-
-
-```
-//float[] myArr = {100, 200, 300};
-
-//println(myArr[2]);
-//myArr[0] = -100;
-//myArr[1] *= 2;
-//myArr[2] -= 5;
-////myArr[3] = 100;
-
-//float[] myArr2 = new float[10];
-//myArr2[0] = 10;
-//myArr[9] = -1000;
-
-float[] positions = new float[100];
-
-void setup() {
-  size(1500, 1000);
-  for (int i = 0; i < 100; i++) {
-    positions[i] = map(i, 0, 100, 0, width);
-  }
-}
-
-void draw() {
-  background(255);
-  for (int i = 0; i < 100; i++) {
-    ellipse(positions[i], height/2, 50, 300);
-    positions[i] += random(-1, 1);
-  } 
-}
-
-```
-
-
-```
-// draw 100 ellipses to the screen in random locations
-// every frame, we'll move each ellipse in some random amount, a few pixels in each direction
-
-float[] xPositions = new float[1000];
-float[] yPositions = new float[1000];
-
-// give the arrays random values
-// random() --> 0 - 1
-// random(5) --> 0 - 5
-// random(5, 10) --> 5 - 10
-
-void setup() {
-  size(1000, 1000);
-  for (int i = 0; i < xPositions.length; i++) {
-    xPositions[i] = random(width);
-    yPositions[i] = random(height);
-  }
-}
-
-void draw() {
-  background(150);
-  noStroke();
-
-  for (int i = 0; i < xPositions.length; i++) {
-    fill(map(i, 0, xPositions.length, 0, 255));
-    ellipse(xPositions[i], yPositions[i], map(i,0,xPositions.length,100,1),  map(i,0,xPositions.length,100,1));
-    xPositions[i] += random(-3, 3);
-    yPositions[i] += random(-3, 3);
-  }
-  
-}
-```
-
 ### Homework
 
+* Practice with git and github! Make many repos for practice and push them to github.com. You can delete your test repos on github.com in the repo Settings page. 
+* No reading this week, we'll catch up on that next week.
+* Each sketch in this folder [https://github.com/whoisbma/Code_1_FA18/tree/master/week-05](https://github.com/whoisbma/Code_1_FA18/tree/master/week-05) has some example stuff working as well as a challenge. Go through each one and make your changes to the code as directed in the comment. Push each sketch to a repo for your week's homework and submit a link to the repo location.
