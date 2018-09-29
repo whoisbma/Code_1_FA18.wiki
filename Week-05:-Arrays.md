@@ -11,9 +11,7 @@
 
 **Git** is software that you install on your computer to do **version control**, or keep snapshots (aka "commits") of a repository ("repo") of code that you can jump back to at any time. Git in its most direct form is not GUI software that has windows and buttons like Photoshop or Google Chrome, it is software controlled through the command line. 
 
-**Github.com** is a website that you can store git commits on. These external locations of repos are known as "remotes" and facilitate things like groups of people contributing to a shared codebase that has its master branch online, available for collaboration, ready to be pulled down or pushed to. 
-
-All homework from this point on should be transitioning to using Git repos stored on Github.com!
+**Github.com** is a website that you can store git repos and their commits on. These external locations of repos are known as "remotes" and facilitate things like groups of people contributing to a shared codebase that has its master branch online, available for collaboration, ready to be pulled down or pushed to. 
 
 A common mistake I was seeing on Thursday - make sure you have `cd`-ed to the **correct location** for your repo before running the `git init` command in terminal! Many people initialized a git repo in their root directory, which can cause problems - it can make any other folder think that it's supposed to commit every change that's made in the entire computer, rather than just the intended repo of code.
 
@@ -26,6 +24,13 @@ Some other resources for review:
 [https://www.elegantthemes.com/blog/resources/git-and-github-a-beginners-guide-for-complete-newbies](https://www.elegantthemes.com/blog/resources/git-and-github-a-beginners-guide-for-complete-newbies)
 
 [https://www.codecademy.com/learn/learn-git](https://www.codecademy.com/learn/learn-git)
+
+##### Arrays
+
+Go through the following resources to review:
+* [https://processing.org/reference/Array.html](https://processing.org/reference/Array.html) 
+* [https://www.youtube.com/watch?v=NptnmWvkbTw](https://www.youtube.com/watch?v=NptnmWvkbTw) 
+* [https://www.youtube.com/watch?v=47JBVxCWXJA](https://www.youtube.com/watch?v=47JBVxCWXJA)
 
 
 ```
