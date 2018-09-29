@@ -32,30 +32,6 @@ Go through the following resources to review:
 * [https://www.youtube.com/watch?v=47JBVxCWXJA](https://www.youtube.com/watch?v=47JBVxCWXJA)
 
 
-```
-void setup() {
-  size(600, 600);  
-}
-
-void draw() {
-  //float bgcolor = map(mouseX, 0, width, 0, 255);
-  //background(bgcolor);
-  //println(bgcolor);
-  
-  for (int i = 0; i < 10; i++) {
-    float c = map(i, 0, 10, 0, 255);
-    fill(c);
-    ellipse(map(i, 0, 10, 0, width), height/2, 50 - i * 5, 50 + i * 10);
-  }
-  
-  rect(0, 0, map(mouseX, 0, width, 0, 100), mouseY);
-  
-  //ellipse(30, height/2, 50, 50);
-  //ellipse(90, height/2, 45, 60);
-  //ellipse(150
-}
-```
-
 
 ```
 //float[] myArr = {100, 200, 300};
@@ -84,8 +60,7 @@ void draw() {
   for (int i = 0; i < 100; i++) {
     ellipse(positions[i], height/2, 50, 300);
     positions[i] += random(-1, 1);
-  }
-  
+  } 
 }
 
 ```
