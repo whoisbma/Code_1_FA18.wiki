@@ -7,7 +7,7 @@
 
 ### Review
 
-##### Git vs. Github:
+#### Git vs. Github:
 
 **Git** is software that you install on your computer to do **version control**, or keep snapshots (aka "commits") of a repository ("repo") of code that you can jump back to at any time. Git in its most direct form is not GUI software that has windows and buttons like Photoshop or Google Chrome, it is software controlled through the command line. 
 
@@ -21,11 +21,10 @@ To push commits to github.com, you'll need to create a repository on github.com,
 
 Some other resources for review:
 
-[https://www.elegantthemes.com/blog/resources/git-and-github-a-beginners-guide-for-complete-newbies](https://www.elegantthemes.com/blog/resources/git-and-github-a-beginners-guide-for-complete-newbies)
+* [https://www.elegantthemes.com/blog/resources/git-and-github-a-beginners-guide-for-complete-newbies](https://www.elegantthemes.com/blog/resources/git-and-github-a-beginners-guide-for-complete-newbies)
+* [https://www.codecademy.com/learn/learn-git](https://www.codecademy.com/learn/learn-git)
 
-[https://www.codecademy.com/learn/learn-git](https://www.codecademy.com/learn/learn-git)
-
-##### Arrays
+#### Arrays
 
 Go through the following resources to review:
 * [https://processing.org/reference/Array.html](https://processing.org/reference/Array.html) 
