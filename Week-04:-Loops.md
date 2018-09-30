@@ -3,8 +3,6 @@
 * `while` loops
 * `for` loops
 * 2D nested loops, 3D nested loops
-* `break`
-* `switch`
 * understanding consecutive loops vs. immediate execution loops
 
 ### Review
