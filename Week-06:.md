@@ -1,3 +1,0 @@
-### Topics
-
-* Multidimensional arrays
