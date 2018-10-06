@@ -5,6 +5,10 @@
 * Multidimensional arrays
 * Objects/Classes preview
 
+### Review
+
+Coming soon
+
 ### Reading
 
 [https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%205.pdf](https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%205.pdf)
