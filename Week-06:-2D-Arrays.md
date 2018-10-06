@@ -13,8 +13,6 @@ Watch these videos:
 
 Arrays (go through the first 4 videos) - [https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bO9RKxHObluh-aPgrrvb4a](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bO9RKxHObluh-aPgrrvb4a)
 
-Objects (go through the first 2 or 3 videos) - [https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bb7z2IJaTlzwzIg_5yvL4i](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bb7z2IJaTlzwzIg_5yvL4i)
-
 ### Reading
 
 [https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%205.pdf](https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%205.pdf)
