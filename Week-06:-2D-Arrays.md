@@ -1,6 +1,7 @@
 ### Topics
 
 * `git clone`
+* `dist()` and `map()` review
 * Multidimensional arrays
 * Objects/Classes preview
 
