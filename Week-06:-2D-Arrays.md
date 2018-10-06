@@ -7,7 +7,13 @@
 
 ### Review
 
-Coming soon
+A quick recap coming soon
+
+Watch these videos:
+
+Arrays (go through the first 4 videos) - [https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bO9RKxHObluh-aPgrrvb4a](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bO9RKxHObluh-aPgrrvb4a)
+
+Objects (go through the first 2 or 3 videos) - [https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bb7z2IJaTlzwzIg_5yvL4i](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bb7z2IJaTlzwzIg_5yvL4i)
 
 ### Reading
 
