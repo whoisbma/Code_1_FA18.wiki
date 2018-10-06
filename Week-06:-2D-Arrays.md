@@ -7,7 +7,7 @@
 
 ### Reading
 
-Check out the reading here:
+[https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%205.pdf](https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%205.pdf)
 
 ### Homework
 
