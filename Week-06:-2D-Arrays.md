@@ -11,4 +11,4 @@ Check out the reading here:
 ### Homework
 
 * Ensure you are comfortable with git and github at this point! 
-* Same as last week, each sketch in this folder https://github.com/whoisbma/Code_1_FA18/tree/master/week-06 has some example stuff working as well as a challenge. Go through each one and make your changes to the code as directed in the comment. Push each sketch to a repo for your week's homework and submit a link to the repo location.
+* Same as last week, each sketch in the week 6 folder in this repo (https://github.com/whoisbma/Code_1_FA18/tree/master/week-06) has some example stuff working as well as a challenge. Go through each one and make your changes to the code as directed in the comment. Push each sketch to a repo for your week's homework and submit a link to the repo location.
