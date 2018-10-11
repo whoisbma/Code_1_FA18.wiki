@@ -40,8 +40,12 @@ ClassName myObject1 = new ClassName();
 ClassName myObject2 = new ClassName();
 
 ClassName[] arrayOfObjects = new ClassName[5];
+for (int i = 0; i < arrayOfObjects.length; i++) {
+  arrayOfObjects[i] = new ClassName();
+}
 
 ArrayList<ClassName> objectArrayList = new ArrayList<ClassName>();
+objectArrayList.add(new ClassName());
 ```
 
 ### Research Homework
