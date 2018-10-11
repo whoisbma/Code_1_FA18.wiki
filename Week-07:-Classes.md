@@ -36,14 +36,17 @@ class ClassName {
 Once a class has been defined, you can use it to create object instances. These can be as individual objects defined as a single variable, or collections of objects in arrays or ArrayLists.
 
 ```
+// creating two objects of type ClassName
 ClassName myObject1 = new ClassName();
 ClassName myObject2 = new ClassName();
 
+// creating an array of 5 ClassName objects
 ClassName[] arrayOfObjects = new ClassName[5];
 for (int i = 0; i < arrayOfObjects.length; i++) {
   arrayOfObjects[i] = new ClassName();
 }
 
+// creating an ArrayList that will store ClassName objects, then add one object
 ArrayList<ClassName> objectArrayList = new ArrayList<ClassName>();
 objectArrayList.add(new ClassName());
 ```
