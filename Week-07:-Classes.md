@@ -20,11 +20,13 @@ class ClassName {
   float myClassFloat;
 
   ClassName() {
-    // the special "constructor" function gets called automatically whenever an object of this class is created.
+    // the special "constructor" function gets called automatically 
+      // whenever an object of this class is created.
   }
 
   void myClassFunction() {
-    // this function is some class-specific behavior that will belong to every object instance.
+    // this function is some class-specific behavior that will 
+      // belong to every object instance.
   }
 }
 ```
