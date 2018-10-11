@@ -33,7 +33,7 @@ class ClassName {
 }
 ```
 
-Once a class has been defined, you can use it to create object instances. These can be as individual objects defined as a single variable, or collections of objects in arrays or ArrayLists.
+Once a class has been defined, you can use it to create object instances. These can be as individual objects defined as a single variable, or collections of objects in arrays or ArrayLists. Aside from needing to call a constructor and use the `new` keyword, this basically is the same idea as creating any variable.
 
 ```
 // creating two objects of type ClassName
