@@ -55,13 +55,17 @@ In order to use objects that you've instantiated, their class methods or variabl
 
 ```
 void draw() {
+  // calling a class method of one object
   myObject1.myClassFunction();
+  // printing a field value of another
   println(myObject2.myClassInt);
 
+  // calling a class method on all the objects in the array
   for (int i = 0; i < arrayOfObjects.length; i++) {
     arrayOfObjects[i].myClassFunction();
   }
 
+  // calling a class method on all the objects in an ArrayList
   for (int i = 0; i < objectArrayList.size(); i++) {
     ClassName obj = objectArrayList.get(i);
     obj.myClassFunction();
