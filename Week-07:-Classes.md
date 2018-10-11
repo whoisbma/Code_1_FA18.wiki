@@ -5,6 +5,7 @@
 * Dot operator, `this` keyword, `new` keyword
 * Bouncing ball to particle generator
 * Classes containing other classes
+* ArrayLists and dynamic collection structures
 
 ### Classes Review
 
@@ -16,7 +17,8 @@ All classes need to be defined before they can be used to instantiate objects.
 
 ```
 class ClassName {
-  int myClassInt; // objects can have their own member variables.
+  // objects can have their own member variables.
+  int myClassInt;
   float myClassFloat;
 
   ClassName() {
@@ -29,6 +31,17 @@ class ClassName {
       // belong to every object instance.
   }
 }
+```
+
+Once a class has been defined, you can use it to create object instances. These can be as individual objects defined as a single variable, or collections of objects in arrays or ArrayLists.
+
+```
+ClassName myObject1 = new ClassName();
+ClassName myObject2 = new ClassName();
+
+ClassName[] arrayOfObjects = new ClassName[5];
+
+ArrayList<ClassName> objectArrayList = new ArrayList<ClassName>();
 ```
 
 ### Research Homework
