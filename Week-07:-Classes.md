@@ -51,6 +51,25 @@ ArrayList<ClassName> objectArrayList = new ArrayList<ClassName>();
 objectArrayList.add(new ClassName());
 ```
 
+In order to use objects that you've instantiated, their class methods or variables should be used in the sketch somehow.
+
+```
+void draw() {
+  myObject1.myClassFunction();
+  println(myObject2.myClassInt);
+
+  for (int i = 0; i < arrayOfObjects.length; i++) {
+    arrayOfObjects[i].myClassFunction();
+  }
+
+  for (int i = 0; i < objectArrayList.size(); i++) {
+    ClassName obj = objectArrayList.get(i);
+    obj.myClassFunction();
+  }
+}
+
+``` 
+
 ### Research Homework
 
 In place of reading for this week is to attend the Programming show at the Whitney. [https://whitney.org/exhibitions/programmed](https://whitney.org/exhibitions/programmed) As noted in class there is pay-what-you-want entry on Friday evenings, but if for some reason there's some other extenuating circumstance that prevents you from being able to see the show, let me know and we'll figure something out. 
