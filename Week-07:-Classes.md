@@ -8,17 +8,23 @@
 
 ### Classes Review
 
+The purpose of a class is to serve as a template used to create "instances" of objects. Objects can have their own data (i.e. class variables, AKA fields or member variables) and their own functionality (class functions, AKA methods).
+
+All classes need to be defined before they can be used to instantiate objects. 
+
+**Basic class definition structure:**
+
 ```
 class ClassName {
-  int myClassInt;
+  int myClassInt; // objects can have their own member variables.
   float myClassFloat;
 
   ClassName() {
-    // the special "constructor" function
+    // the special "constructor" function gets called automatically whenever an object of this class is created.
   }
 
-  void myClassMethod() {
-    // a method is a class-owned function
+  void myClassFunction() {
+    // this function is some class-specific behavior that will belong to every object instance.
   }
 }
 ```
