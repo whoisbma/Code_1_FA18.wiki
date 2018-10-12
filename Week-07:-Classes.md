@@ -87,3 +87,7 @@ If you can't go this week, its ok, but try to go as soon as possible!
 **Code:**
 
 **Midterm Preparation:**
+
+There will be an in-class midterm next week. The format of the test will be the same as the recent homework - a repo of programming questions to figure out. You can use the internet to look at the processing reference pages in order to solve any problems - for example let's say you forgot the exact syntax of defining an array - its ok to look it up.
+
+The midterm will take about an hour and a half. You'll be turning it in by creating a github repo with your sketches as answers to the questions. Correctly creating the repo is part of the test!
