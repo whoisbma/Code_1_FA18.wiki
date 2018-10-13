@@ -86,7 +86,7 @@ If you can't go this week, its ok, but try to go as soon as possible!
 
 **Watch:**
 
-[https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bb7z2IJaTlzwzIg_5yvL4i](This playlist)
+[Daniel Shiffman playlist on OOP](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bb7z2IJaTlzwzIg_5yvL4i)
 
 **Code:**
 
