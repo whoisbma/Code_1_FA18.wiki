@@ -2,7 +2,7 @@
 
 * Arrays review
 * Classes, Objects
-* Dot operator, `this` keyword, `new` keyword
+* Dot operator, `this` keyword, `new` keyword, `null`
 * Bouncing ball to particle generator
 * Classes containing other classes
 * ArrayLists and dynamic collection structures
