@@ -86,6 +86,8 @@ If you can't go this week, its ok, but try to go as soon as possible!
 
 **Code:**
 
+Download the three week 7 examples, read the comments at the top, and submit a new sketch, following the instructions for each one. [https://github.com/whoisbma/Code_1_FA18/tree/master/week-07](https://github.com/whoisbma/Code_1_FA18/tree/master/week-07)
+
 **Midterm Preparation:**
 
 There will be an in-class midterm next week. The format of the test will be the same as the recent homework - a repo of programming questions to figure out. You can use the internet to look at the processing reference pages in order to solve any problems - for example let's say you forgot the exact syntax of defining an array - its ok to look it up.
