@@ -12,7 +12,7 @@ Review the PImage class information here: https://processing.org/reference/PImag
 
 ### Homework: 
 
-* Go through the following Daniel Shiffman videos: 
+* Go through the following Daniel Shiffman videos reviewing PImages: 
   * https://www.youtube.com/watch?v=-f0WEitGmiw&vl=en
   * https://www.youtube.com/watch?v=7BoJBYh16CQ
   * https://www.youtube.com/watch?v=DPFJROWdkQ8
