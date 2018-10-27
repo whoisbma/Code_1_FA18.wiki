@@ -16,3 +16,6 @@ Review the PImage class information here: https://processing.org/reference/PImag
   * https://www.youtube.com/watch?v=-f0WEitGmiw&vl=en
   * https://www.youtube.com/watch?v=7BoJBYh16CQ
   * https://www.youtube.com/watch?v=DPFJROWdkQ8
+* There are three code challenges this week, located here: https://github.com/whoisbma/Code_1_FA18/tree/master/week-09 - they all rely on applying the use of PImages to classes and arrays. 
+* Go to the Whitney exhibit if you haven't yet, and post your comments on the canvas discussion board!
+* Read Chapter 6 of Form + Code and post to the canvas discussion board - https://github.com/whoisbma/Code_1_FA18/blob/master/readings/FORM%2BCODE%206.pdf 
