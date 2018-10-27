@@ -1,4 +1,1 @@
-midterm
-binary if time?
-color variable
-pimage
+This week was the midterm!
