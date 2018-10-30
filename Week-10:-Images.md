@@ -7,3 +7,5 @@ colormode
 color datatype
 
 image processing
+
+video
