@@ -10,4 +10,8 @@ color datatype
 
 image processing
 
+pixels
+
 video
+
+by extension, libraries
