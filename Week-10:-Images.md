@@ -1,4 +1,4 @@
-### TOPICS
+### Topics:
 
 * review homework
 * modulo operator
