@@ -4,3 +4,10 @@
 * `keyPressed` system bool vs. `keyPressed()` function
 * what is ASCII?
 * `key`, `keyCode`
+* text functions in Processing
+
+https://processing.org/tutorials/interactivity/
+
+https://processing.org/tutorials/typography/
+
+https://processing.org/tutorials/text/
