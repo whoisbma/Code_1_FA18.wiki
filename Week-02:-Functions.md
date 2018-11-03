@@ -1,7 +1,7 @@
 ### Topics
 
 * Using functions to package/encapsulate behavior
-* Defining `void` functions, arguments/parameters)
+* Defining `void` functions, arguments/parameters
 * Function overloading (G, GA, RGB, RGBA)
 * Terminal/command line as basic interface to the operating system
 * Basic terminal/command line navigation
