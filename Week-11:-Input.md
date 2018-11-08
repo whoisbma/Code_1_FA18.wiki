@@ -5,6 +5,7 @@
 * what is ASCII?
 * `key`, `keyCode`
 * text functions in Processing
+* 'paint program' exercise
 
 https://processing.org/tutorials/interactivity/
 
