@@ -1,4 +1,7 @@
 * trig functions
+  * `sin()` and `cos()` to create oscillation behavior
+  * controlling amplitude and frequency
+  * layering trigonometric functions together for more complex results
   * https://github.com/whoisbma/Code_1_FA17/tree/master/week-09/oscillation/oscillate0
   * https://github.com/whoisbma/Code_1_FA17/tree/master/week-09/oscillation/oscillate1
   * https://github.com/whoisbma/Code_1_FA17/tree/master/week-09/oscillation/oscillate2
