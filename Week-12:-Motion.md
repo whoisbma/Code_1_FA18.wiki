@@ -25,6 +25,14 @@
 
 ### Homework 
  
+* Thanksgiving is next week, so take the opportunity to correct and submit old homeworks. 
+* Review the sample projects in the FORM + CODE book, and pick one that you find visually interesting. Write and submit some pseudocode that you think could be how the creator of the work created it. Invent a way for to give the work greater depth as a system. For example, on page 4 of chapter 4 is Jasper Johns' flag painting. You could say: 
+```
+// load a pimage from an american flag
+// loop three times, drawing large flag first, etc. etc.
+```
+and a way to expand on that painting would be for example to create a function that takes as an argument how many flags to display, where their sizes are set dynamically based on the number. 
+
 * Review trig: https://processing.org/tutorials/trig/
 * Go through the first three of the following Dan Shiffman videos: https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bR4BcLjHHTopXItSjRA7yG
 * Remember this kind of pattern that we did earlier in the semester? We used conditionals to move a shape across and down the screen. For this week, submit a sketch that uses oscillation instead of conditional logic to create a visual pattern.
