@@ -24,7 +24,7 @@
 * noise
 
 ### Homework 
-
+ 
 * Review trig: https://processing.org/tutorials/trig/
 * Go through the first three of the following Dan Shiffman videos: https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bR4BcLjHHTopXItSjRA7yG
 * Remember this kind of pattern that we did earlier in the semester? We used conditionals to move a shape across and down the screen. For this week, submit a sketch that uses oscillation instead of conditional logic to create a visual pattern.
