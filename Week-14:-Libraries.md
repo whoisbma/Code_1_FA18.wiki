@@ -35,6 +35,8 @@ There are many ways to prepare for the final exam. I'd suggest the following:
   * Classes, objects
   * PVectors
   * `sin()` `cos()`
+  * handling different kinds of key and mouse input
+  * 
 * If you find yourself weak in certain areas, go over Daniel Shiffman's Processing tutorial videos on the topic. (This can be a time sink.) These are the topics that we covered in detail: 
   * [Introduction](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZYJC7L-r6rX6utt6wwJCyi)
   * [Drawing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bsRnSEJ9tRn4V_XCGXovs4)
