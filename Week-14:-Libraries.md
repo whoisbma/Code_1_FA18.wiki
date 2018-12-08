@@ -21,11 +21,11 @@ The following elements should remain intact, but in a different form:
 
 An example:
 
-__Two players can move in different directions around the screen. Periodically an apple appears and then disappears. If a player can touch it, the player's score goes up by one.__
+* _Two players can move in different directions around the screen. Periodically an apple appears and then disappears. If a player can touch it, the player's score goes up by one._
 
 Another example:
 
-__One player can move in different directions around the screen. Asteroids appear at the edge of the screen and move towards the player. The score constantly increases until the player is touched by an asteroid, ending the game.__
+* _One player can move in different directions around the screen. Asteroids appear at the edge of the screen and move towards the player. The score constantly increases until the player is touched by an asteroid, ending the game._
 
 ### Preparation for the FINAL
 
