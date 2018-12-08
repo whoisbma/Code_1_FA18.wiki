@@ -19,13 +19,9 @@ The following elements should remain intact, but in a different form:
 * There should be one or more system controlled objects (i.e. the ball is a system controlled object)
 * There should remain some kind of collision detection between the objects with some resultant effect (i.e. the ball bounces off the paddle)
 
-An example:
+An example: _Two players can move in different directions around the screen. Periodically an apple appears and then disappears. If a player can touch it, the player's score goes up by one._
 
-* _Two players can move in different directions around the screen. Periodically an apple appears and then disappears. If a player can touch it, the player's score goes up by one._
-
-Another example:
-
-* _One player can move in different directions around the screen. Asteroids appear at the edge of the screen and move towards the player. The score constantly increases until the player is touched by an asteroid, ending the game._
+Another example: _One player can move in different directions around the screen. Asteroids appear at the edge of the screen and move towards the player. The score constantly increases until the player is touched by an asteroid, ending the game._
 
 ### Preparation for the FINAL
 
