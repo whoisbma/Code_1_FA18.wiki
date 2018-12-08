@@ -10,9 +10,22 @@
 
 ### Homework
 
-This is the last week of homework! Your challenge this week is to modify the Pong code I wrote in class. 
-* 
+This is the last week of homework! Your challenge this week is to modify the Pong code I wrote in class, with one main caveat: your modification should be _totally unrecognizable_ from Pong. 
 
+The following elements should remain intact, but in a different form:
+
+* There should still be scoring of some kind, and a goal associated with the scoring.
+* There should be one or more player controllable objects (i.e. the Paddle object is player controllable)
+* There should be one or more system controlled objects (i.e. the ball is a system controlled object)
+* There should remain some kind of collision detection between the objects with some resultant effect (i.e. the ball bounces off the paddle)
+
+An example:
+
+__Two players can move in different directions around the screen. Periodically an apple appears and then disappears. If a player can touch it, the player's score goes up by one.__
+
+Another example:
+
+__One player can move in different directions around the screen. Asteroids appear at the edge of the screen and move towards the player. The score constantly increases until the player is touched by an asteroid, ending the game.__
 
 ### Preparation for the FINAL
 
