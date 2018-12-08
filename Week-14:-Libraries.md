@@ -22,5 +22,16 @@ There are many ways to prepare for the final exam. I'd suggest the following:
 
 * Go over all the homework. Make sure you know how to answer each of them and why the answer is what it is. See if you can reproduce the behavior in the starting point of the homework sketches from nothing. 
 * Go over the midterm again. Make sure you can answer all the questions. Same as above, try reproducing the behavior of each of them from an empty sketch.
-* If you find yourself weak in certain areas, go over Daniel Shiffman's Processing tutorial videos on the topic. 
+* If you find yourself weak in certain areas, go over Daniel Shiffman's Processing tutorial videos on the topic. (This can be a time sink.) These are the topics that we covered in detail: 
   * [Introduction](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZYJC7L-r6rX6utt6wwJCyi)
+  * [Drawing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bsRnSEJ9tRn4V_XCGXovs4)
+  * [Processing Environment](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Yo4VdQ4ZTtqRQ1AE4t_Ep9)
+  * [Interaction](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6by61pbhdvyEpIeymlmnXzD)
+  * [Variables](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFNOgoIMSbSYOkKNTo89uf)
+  * [Conditionals](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YqykuLs00261JCqnL_NNZ_)
+  * [Loops](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bm-3M4Wntd4yYZGKwiKfrQ)
+  * [Functions](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ajGB2OI3hl5DZsD1Fw1WzR)
+  * [Object Oriented Programming](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bb7z2IJaTlzwzIg_5yvL4i)
+  * [Arrays](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bO9RKxHObluh-aPgrrvb4a)
+  * [Images & Pixels](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YB9x6f23CBftiyx0u_5sO9)
+
