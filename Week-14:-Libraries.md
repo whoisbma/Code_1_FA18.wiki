@@ -38,7 +38,7 @@ There are many ways to prepare for the final exam. I'd suggest the following:
   * handling different kinds of key and mouse input
   * images, using `get()` and color related functions
   * the modulo operator
-  * bonus - binary, noise, and other topics
+  * bonus - binary, hexadecimal, noise, and other topics
 * If you find yourself weak in certain areas, go over Daniel Shiffman's Processing tutorial videos on the topic. (This can be a time sink.) These are the topics that we covered in detail: 
   * [Introduction](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZYJC7L-r6rX6utt6wwJCyi)
   * [Drawing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bsRnSEJ9tRn4V_XCGXovs4)
