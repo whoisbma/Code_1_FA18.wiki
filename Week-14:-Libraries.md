@@ -31,6 +31,10 @@ There are many ways to prepare for the final exam. I'd suggest the following:
 
 * Go over all the homework. Make sure you know how to answer each of them and why the answer is what it is. See if you can reproduce the behavior in the starting point of the homework sketches from nothing. 
 * Go over the midterm again. Make sure you can answer all the questions. Same as above, try reproducing the behavior of each of them from an empty sketch.
+* The new topics since the midterm that will be covered include: 
+  * Classes, objects
+  * PVectors
+  * `sin()` `cos()`
 * If you find yourself weak in certain areas, go over Daniel Shiffman's Processing tutorial videos on the topic. (This can be a time sink.) These are the topics that we covered in detail: 
   * [Introduction](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZYJC7L-r6rX6utt6wwJCyi)
   * [Drawing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bsRnSEJ9tRn4V_XCGXovs4)
